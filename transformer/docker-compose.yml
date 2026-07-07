@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  sign-training:
+    build: .
+    container_name: TRANSFORMER
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./output:/app/output
+  
+    command: python train_and_evaluate.py
