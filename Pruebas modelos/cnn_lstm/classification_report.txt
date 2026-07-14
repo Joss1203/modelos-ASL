@@ -1,0 +1,16 @@
+                precision    recall  f1-score   support
+
+          help       1.00      1.00      1.00        11
+       i_or_me       1.00      1.00      1.00         9
+         light       1.00      0.80      0.89         5
+          need       1.00      1.00      1.00         7
+            no       1.00      1.00      1.00         9
+         paper       0.92      1.00      0.96        12
+        pillow       1.00      0.91      0.95        11
+remote_control       0.88      1.00      0.93         7
+       service       1.00      1.00      1.00        12
+         towel       1.00      1.00      1.00        12
+
+      accuracy                           0.98        95
+     macro avg       0.98      0.97      0.97        95
+  weighted avg       0.98      0.98      0.98        95
