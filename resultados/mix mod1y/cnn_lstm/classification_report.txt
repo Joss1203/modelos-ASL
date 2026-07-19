@@ -1,0 +1,34 @@
+                 precision    recall  f1-score   support
+
+          Clean       0.67      0.80      0.73        10
+            Eat       0.75      0.60      0.67        10
+        Give_me       0.67      0.60      0.63        10
+  Give_somebody       0.58      0.70      0.64        10
+             Go       0.91      1.00      0.95        10
+            Ice       0.70      0.70      0.70        10
+        Include       0.86      0.75      0.80         8
+ Like_Something       0.55      0.60      0.57        10
+      Like_alot       1.00      0.30      0.46        10
+   Like_similar       0.50      0.60      0.55        10
+           Make       1.00      0.90      0.95        10
+          Order       0.77      0.83      0.80        12
+        Request       0.82      0.90      0.86        10
+           Soda       0.80      1.00      0.89        12
+            Tea       0.78      0.58      0.67        12
+           Want       0.67      0.67      0.67        12
+          Water       1.00      0.88      0.93         8
+Work_doneormade       1.00      0.80      0.89        10
+           help       1.00      0.75      0.86         8
+           i-me       0.80      0.57      0.67         7
+          light       0.78      0.88      0.82         8
+           need       0.57      0.50      0.53         8
+             no       0.64      0.70      0.67        10
+          paper       0.82      0.90      0.86        10
+         pillow       1.00      1.00      1.00        12
+ remote_control       0.67      0.86      0.75         7
+        service       0.75      0.90      0.82        10
+          towel       0.77      1.00      0.87        10
+
+       accuracy                           0.76       274
+      macro avg       0.78      0.76      0.76       274
+   weighted avg       0.78      0.76      0.76       274

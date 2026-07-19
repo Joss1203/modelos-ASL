@@ -1,0 +1,11 @@
+COMPARACION SVM vs DTW
+timestamp_utc: 2026-07-15T18:54:47.375193Z
+feature_mode: landmarks
+hand_column: handedness
+hand_order: Left, Right
+svm_accuracy: 0.8836
+svm_f1_macro: 0.8843
+dtw_accuracy: 0.8995
+dtw_f1_macro: 0.8947
+svm_artifact: models/model_svm.joblib
+dtw_artifact: models/model_dtw.joblib
